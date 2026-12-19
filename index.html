@@ -9,7 +9,7 @@
 <title>Asandel Garden | Bring Nature Home</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
@@ -25,632 +25,144 @@
 --border:#e6e8de;
 --shadow:0 18px 50px rgba(20,45,28,.12);
 }
-
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-font-family:'DM Sans',sans-serif;
-background:var(--cream);
-color:var(--text);
-overflow-x:hidden;
-}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden}
 a{text-decoration:none;color:inherit}
-button,input{font-family:inherit}
+button,input,select{font-family:inherit}
 button{cursor:pointer}
 img{display:block;width:100%;object-fit:cover}
 .container{width:min(1200px,92%);margin:auto}
 .section{padding:100px 0}
-.eyebrow{
-font-size:11px;
-letter-spacing:3px;
-text-transform:uppercase;
-font-weight:700;
-color:var(--gold);
-margin-bottom:20px;
-}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:20px}
 h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}
-.btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-gap:10px;
-padding:15px 24px;
-border:0;
-border-radius:3px;
-font-size:12px;
-font-weight:700;
-letter-spacing:.8px;
-transition:.3s;
-}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border:0;border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.8px;transition:.3s}
 .btn:hover{transform:translateY(-3px)}
 .btn-gold{background:var(--gold);color:var(--deep)}
 .btn-green{background:var(--green);color:white}
 .btn-outline{border:1px solid #ffffff90;color:white;background:transparent}
 .btn-light{background:#e9e5d9;color:var(--green)}
-
-/* TOP BAR */
-.topbar{
-background:var(--deep);
-color:#d7c49e;
-text-align:center;
-padding:10px;
-font-size:10px;
-letter-spacing:2px;
-text-transform:uppercase;
-}
-
-/* NAVIGATION */
-header{
-position:sticky;
-top:0;
-z-index:100;
-background:rgba(248,245,237,.96);
-backdrop-filter:blur(15px);
-border-bottom:1px solid var(--border);
-}
-.nav{
-min-height:86px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px;
-}
+.topbar{background:var(--deep);color:#d7c49e;text-align:center;padding:10px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+header{position:sticky;top:0;z-index:100;background:rgba(248,245,237,.96);backdrop-filter:blur(15px);border-bottom:1px solid var(--border)}
+.nav{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-symbol{
-width:45px;height:45px;
-background:var(--green);
-color:var(--gold);
-border-radius:50%;
-display:grid;place-items:center;
-font-size:27px;
-}
-.brand-name{
-font-family:'Playfair Display',serif;
-font-size:24px;
-letter-spacing:1px;
-color:var(--green);
-}
-.brand-sub{
-font-size:9px;
-letter-spacing:2px;
-color:var(--muted);
-margin-top:4px;
-}
-.nav-links{
-display:flex;
-align-items:center;
-gap:27px;
-}
-.nav-links a{
-font-size:12px;
-font-weight:600;
-transition:.2s;
-}
+.brand-symbol{width:45px;height:45px;background:var(--green);color:var(--gold);border-radius:50%;display:grid;place-items:center;font-size:27px}
+.brand-name{font-family:'Playfair Display',serif;font-size:24px;letter-spacing:1px;color:var(--green)}
+.brand-sub{font-size:9px;letter-spacing:2px;color:var(--muted);margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:27px}
+.nav-links a{font-size:12px;font-weight:600;transition:.2s}
 .nav-links a:hover{color:var(--leaf)}
-.cart-btn{
-border:0;
-background:var(--green);
-color:white;
-padding:12px 18px;
-border-radius:30px;
-font-size:12px;
-}
-.cart-count{
-background:var(--gold);
-color:var(--deep);
-padding:3px 7px;
-border-radius:50%;
-margin-left:5px;
-}
-.menu-btn{
-display:none;
-background:none;
-border:0;
-font-size:27px;
-color:var(--green);
-}
-
-/* HERO */
-.hero{
-min-height:650px;
-display:flex;
-align-items:center;
-color:white;
-background:
-linear-gradient(90deg,rgba(7,33,20,.9) 0%,rgba(7,33,20,.65) 45%,rgba(7,33,20,.12) 100%),
-url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=2000&q=90')
-center/cover;
-}
+.cart-btn{border:0;background:var(--green);color:white;padding:12px 18px;border-radius:30px;font-size:12px}
+.cart-count{background:var(--gold);color:var(--deep);padding:3px 7px;border-radius:50%;margin-left:5px}
+.menu-btn{display:none;background:none;border:0;font-size:27px;color:var(--green)}
+.hero{min-height:650px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(7,33,20,.9),rgba(7,33,20,.65) 45%,rgba(7,33,20,.12)),url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=2000&q=90') center/cover}
 .hero-content{max-width:700px;padding:90px 0}
-.hero h1{
-font-size:clamp(48px,7vw,86px);
-line-height:1.07;
-margin-bottom:25px;
-}
+.hero h1{font-size:clamp(48px,7vw,86px);line-height:1.07;margin-bottom:25px}
 .hero h1 em{color:#d6b87d}
-.hero p{
-max-width:530px;
-color:#e0e7df;
-font-size:15px;
-line-height:1.9;
-}
-.hero-buttons{
-display:flex;
-gap:15px;
-flex-wrap:wrap;
-margin-top:35px;
-}
-.hero-note{
-margin-top:40px;
-font-size:10px;
-letter-spacing:2px;
-color:#d4d8cf;
-}
-
-/* TRUST BAR */
-.trust{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-background:white;
-padding:30px 4%;
-border-bottom:1px solid var(--border);
-}
+.hero p{max-width:530px;color:#e0e7df;font-size:15px;line-height:1.9}
+.hero-buttons{display:flex;gap:15px;flex-wrap:wrap;margin-top:35px}
+.hero-note{margin-top:40px;font-size:10px;letter-spacing:2px;color:#d4d8cf}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);background:white;padding:30px 4%;border-bottom:1px solid var(--border)}
 .trust-item{text-align:center;padding:10px}
 .trust-icon{font-size:25px;margin-bottom:10px}
 .trust-item h4{font-size:12px;color:var(--green);margin-bottom:5px}
 .trust-item p{font-size:10px;color:var(--muted)}
-
-/* SECTION HEADING */
 .heading{text-align:center;margin-bottom:50px}
 .heading .eyebrow{color:var(--leaf)}
-.heading h2{
-font-size:clamp(34px,5vw,52px);
-color:var(--green);
-}
-.heading p{
-max-width:600px;
-margin:17px auto 0;
-color:var(--muted);
-font-size:13px;
-line-height:1.9;
-}
-
-/* COLLECTIONS */
-.collections{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px;
-}
-.collection{
-height:270px;
-position:relative;
-overflow:hidden;
-border-radius:4px;
-background:#dce5d7;
-cursor:pointer;
-}
+.heading h2{font-size:clamp(34px,5vw,52px);color:var(--green)}
+.heading p{max-width:600px;margin:17px auto 0;color:var(--muted);font-size:13px;line-height:1.9}
+.collections{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.collection{height:270px;position:relative;overflow:hidden;border-radius:4px;background:#dce5d7;cursor:pointer}
 .collection img{height:100%;transition:.5s}
 .collection:hover img{transform:scale(1.08)}
-.collection:after{
-content:"";
-position:absolute;
-inset:0;
-background:linear-gradient(transparent 35%,rgba(7,31,19,.8));
-}
-.collection-title{
-position:absolute;
-bottom:24px;
-left:22px;
-z-index:2;
-color:white;
-font-family:'Playfair Display',serif;
-font-size:25px;
-}
-.collection-title span{
-display:block;
-font-family:'DM Sans',sans-serif;
-font-size:10px;
-letter-spacing:1px;
-margin-top:8px;
-}
-
-/* SHOP */
+.collection:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(7,31,19,.8))}
+.collection-title{position:absolute;bottom:24px;left:22px;z-index:2;color:white;font-family:'Playfair Display',serif;font-size:25px}
+.collection-title span{display:block;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:1px;margin-top:8px}
 .shop-section{background:white}
-.shop-toolbar{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
-flex-wrap:wrap;
-margin-bottom:35px;
-}
-.search{
-width:280px;
-max-width:100%;
-padding:14px 17px;
-border:1px solid var(--border);
-background:var(--cream);
-outline:none;
-border-radius:3px;
-font-size:12px;
-}
+.shop-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:35px}
+.search{width:280px;max-width:100%;padding:14px 17px;border:1px solid var(--border);background:var(--cream);outline:none;border-radius:3px;font-size:12px}
 .search:focus{border-color:var(--leaf)}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
-.filter{
-border:1px solid var(--border);
-background:white;
-color:var(--text);
-padding:10px 15px;
-border-radius:25px;
-font-size:11px;
-}
-.filter:hover,.filter.active{
-background:var(--green);
-color:white;
-border-color:var(--green);
-}
-.plant-grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:24px;
-}
-.plant-card{
-border:1px solid #eceee6;
-background:white;
-border-radius:4px;
-overflow:hidden;
-transition:.3s;
-}
-.plant-card:hover{
-transform:translateY(-5px);
-box-shadow:var(--shadow);
-}
-.plant-photo{
-height:260px;
-background:#e5e9df;
-position:relative;
-overflow:hidden;
-cursor:pointer;
-}
+.filter{border:1px solid var(--border);background:white;color:var(--text);padding:10px 15px;border-radius:25px;font-size:11px}
+.filter:hover,.filter.active{background:var(--green);color:white;border-color:var(--green)}
+.plant-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.plant-card{border:1px solid #eceee6;background:white;border-radius:4px;overflow:hidden;transition:.3s}
+.plant-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.plant-photo{height:260px;background:#e5e9df;position:relative;overflow:hidden;cursor:pointer}
 .plant-photo img{height:100%;transition:.4s}
 .plant-card:hover .plant-photo img{transform:scale(1.04)}
-.plant-tag{
-position:absolute;
-top:15px;
-left:15px;
-background:var(--cream);
-color:var(--green);
-font-size:9px;
-font-weight:700;
-letter-spacing:1px;
-padding:8px 11px;
-text-transform:uppercase;
-}
+.plant-tag{position:absolute;top:15px;left:15px;background:var(--cream);color:var(--green);font-size:9px;font-weight:700;letter-spacing:1px;padding:8px 11px;text-transform:uppercase;z-index:2}
 .plant-info{padding:19px}
-.plant-info h3{
-font-size:22px;
-color:var(--green);
-margin-bottom:8px;
-cursor:pointer;
-}
-.plant-info p{
-font-size:11px;
-line-height:1.7;
-color:var(--muted);
-min-height:38px;
-}
-.plant-bottom{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:10px;
-margin-top:18px;
-}
-.plant-price{
-font-weight:700;
-font-size:15px;
-color:var(--green);
-}
-.add-btn{
-border:0;
-background:var(--green);
-color:white;
-padding:11px 13px;
-font-size:10px;
-border-radius:3px;
-}
+.plant-info h3{font-size:22px;color:var(--green);margin-bottom:8px;cursor:pointer}
+.plant-info p{font-size:11px;line-height:1.7;color:var(--muted);min-height:38px}
+.plant-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px}
+.plant-price{font-weight:700;font-size:15px;color:var(--green)}
+.add-btn{border:0;background:var(--green);color:white;padding:11px 13px;font-size:10px;border-radius:3px}
 .add-btn:hover{background:var(--leaf)}
-.no-results{
-grid-column:1/-1;
-text-align:center;
-padding:50px;
-color:var(--muted);
-}
-
-/* IMAGE PLACEHOLDER */
-.photo-placeholder{
-height:100%;
-width:100%;
-display:flex;
-align-items:center;
-justify-content:center;
-flex-direction:column;
-gap:14px;
-background:
-radial-gradient(circle at 30% 20%,#dfe9d8,#c7d6c5 70%);
-color:var(--green);
-text-align:center;
-padding:20px;
-}
-.photo-placeholder .leaf{
-font-size:45px;
-opacity:.7;
-}
-.photo-placeholder strong{
-font-family:'Playfair Display',serif;
-font-size:19px;
-}
-.photo-placeholder small{
-font-size:9px;
-letter-spacing:2px;
-text-transform:uppercase;
-}
-
-/* ABOUT */
-.about-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:75px;
-align-items:center;
-}
+.no-results{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted)}
+.photo-placeholder{height:100%;width:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:radial-gradient(circle at 30% 20%,#dfe9d8,#c7d6c5 70%);color:var(--green);text-align:center;padding:20px}
+.photo-placeholder .leaf{font-size:45px;opacity:.7}
+.photo-placeholder strong{font-family:'Playfair Display',serif;font-size:19px}
+.photo-placeholder small{font-size:9px;letter-spacing:2px;text-transform:uppercase}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}
 .about-image{position:relative}
-.about-image img{
-height:490px;
-border-radius:4px;
-}
-.about-image:before{
-content:"";
-position:absolute;
-width:90px;height:90px;
-border:2px solid var(--gold);
-bottom:-20px;
-right:-20px;
-z-index:-1;
-}
-.about-copy h2{
-font-size:47px;
-line-height:1.2;
-color:var(--green);
-margin-bottom:24px;
-}
-.about-copy p{
-font-size:13px;
-line-height:2;
-color:var(--muted);
-margin-bottom:17px;
-}
+.about-image img{height:490px;border-radius:4px}
+.about-image:before{content:"";position:absolute;width:90px;height:90px;border:2px solid var(--gold);bottom:-20px;right:-20px;z-index:-1}
+.about-copy h2{font-size:47px;line-height:1.2;color:var(--green);margin-bottom:24px}
+.about-copy p{font-size:13px;line-height:2;color:var(--muted);margin-bottom:17px}
 .about-list{margin:25px 0}
-.about-list div{
-font-size:12px;
-margin:14px 0;
-}
+.about-list div{font-size:12px;margin:14px 0}
 .about-list span{color:var(--gold);margin-right:10px}
-
-/* CARE */
-.care-section{
-background:var(--green);
-color:white;
-}
+.care-section{background:var(--green);color:white}
 .care-section .heading h2{color:white}
 .care-section .heading p{color:#c4d2c5}
-.care-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:24px;
-}
-.care-card{
-border:1px solid #ffffff25;
-padding:32px;
-background:#ffffff08;
-border-radius:4px;
-}
+.care-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.care-card{border:1px solid #ffffff25;padding:32px;background:#ffffff08;border-radius:4px}
 .care-icon{font-size:31px;margin-bottom:20px}
-.care-card h3{
-font-size:25px;
-margin-bottom:15px;
-}
-.care-card p{
-color:#c5d1c6;
-font-size:12px;
-line-height:1.9;
-}
-
-/* CONTACT */
-.contact{
-background:#ece6d8;
-padding:80px 0;
-}
-.contact-inner{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:30px;
-flex-wrap:wrap;
-}
-.contact h2{
-font-size:42px;
-color:var(--green);
-margin-bottom:15px;
-}
-.contact p{
-color:var(--muted);
-font-size:13px;
-line-height:1.8;
-}
+.care-card h3{font-size:25px;margin-bottom:15px}
+.care-card p{color:#c5d1c6;font-size:12px;line-height:1.9}
+.contact{background:#ece6d8;padding:80px 0}
+.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.contact h2{font-size:42px;color:var(--green);margin-bottom:15px}
+.contact p{color:var(--muted);font-size:13px;line-height:1.8}
 .contact-actions{display:flex;gap:12px;flex-wrap:wrap}
-
-/* FOOTER */
-footer{
-background:var(--deep);
-color:white;
-padding:60px 0 25px;
-}
-.footer-grid{
-display:grid;
-grid-template-columns:2fr 1fr 1fr;
-gap:50px;
-margin-bottom:45px;
-}
-.footer-about p{
-font-size:12px;
-color:#a8b8aa;
-line-height:1.9;
-max-width:350px;
-margin-top:20px;
-}
-footer h4{
-font-size:11px;
-letter-spacing:2px;
-color:var(--gold);
-margin-bottom:22px;
-}
+footer{background:var(--deep);color:white;padding:60px 0 25px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;margin-bottom:45px}
+.footer-about p{font-size:12px;color:#a8b8aa;line-height:1.9;max-width:350px;margin-top:20px}
+footer h4{font-size:11px;letter-spacing:2px;color:var(--gold);margin-bottom:22px}
 footer ul{list-style:none}
-footer li{
-font-size:12px;
-color:#a8b8aa;
-margin-bottom:15px;
-}
+footer li{font-size:12px;color:#a8b8aa;margin-bottom:15px}
 footer li a:hover{color:white}
-.footer-bottom{
-border-top:1px solid #ffffff20;
-padding-top:23px;
-display:flex;
-justify-content:space-between;
-gap:20px;
-font-size:10px;
-color:#819285;
-}
-
-/* CART */
-.overlay{
-position:fixed;
-inset:0;
-background:#0008;
-z-index:200;
-visibility:hidden;
-opacity:0;
-transition:.3s;
-}
+.footer-bottom{border-top:1px solid #ffffff20;padding-top:23px;display:flex;justify-content:space-between;gap:20px;font-size:10px;color:#819285}
+.overlay{position:fixed;inset:0;background:#0008;z-index:200;visibility:hidden;opacity:0;transition:.3s}
 .overlay.show{visibility:visible;opacity:1}
-.drawer{
-position:fixed;
-top:0;right:-450px;
-height:100%;
-width:min(420px,100%);
-background:white;
-z-index:201;
-padding:28px;
-overflow:auto;
-transition:.35s;
-}
+.drawer{position:fixed;top:0;right:-450px;height:100%;width:min(420px,100%);background:white;z-index:201;padding:28px;overflow:auto;transition:.35s}
 .drawer.open{right:0}
-.drawer-head{
-display:flex;
-justify-content:space-between;
-align-items:center;
-padding-bottom:20px;
-border-bottom:1px solid var(--border);
-}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--border)}
 .drawer-head h2{font-size:28px;color:var(--green)}
-.close{
-border:0;
-background:none;
-font-size:26px;
-}
+.close{border:0;background:none;font-size:26px}
 .cart-items{padding:22px 0}
-.cart-row{
-display:grid;
-grid-template-columns:65px 1fr auto;
-gap:12px;
-align-items:center;
-margin-bottom:20px;
-}
+.cart-row{display:grid;grid-template-columns:65px 1fr auto;gap:12px;align-items:center;margin-bottom:20px}
 .cart-row img{height:65px;border-radius:3px}
 .cart-row h4{font-size:12px;margin-bottom:5px}
 .cart-row p{font-size:10px;color:var(--muted)}
 .qty{display:flex;gap:8px;align-items:center;margin-top:8px}
-.qty button{
-width:23px;height:23px;
-border:1px solid var(--border);
-border-radius:50%;
-background:white;
-}
-.remove{
-border:0;background:none;
-color:#a66;font-size:10px;
-}
-.cart-total{
-display:flex;
-justify-content:space-between;
-border-top:1px solid var(--border);
-padding-top:20px;
-font-weight:700;
-color:var(--green);
-}
+.qty button{width:23px;height:23px;border:1px solid var(--border);border-radius:50%;background:white}
+.remove{border:0;background:none;color:#a66;font-size:10px}
+.cart-total{display:flex;justify-content:space-between;border-top:1px solid var(--border);padding-top:20px;font-weight:700;color:var(--green)}
 .checkout{width:100%;margin-top:20px}
-.cart-note{
-font-size:10px;
-line-height:1.8;
-color:var(--muted);
-margin-top:15px;
-}
-.empty-cart{
-text-align:center;
-padding:45px 0;
-font-size:13px;
-color:var(--muted);
-}
-
-/* DETAILS MODAL */
-.modal{
-position:fixed;
-inset:0;
-z-index:250;
-display:none;
-align-items:center;
-justify-content:center;
-padding:20px;
-background:#0009;
-}
+.cart-note{font-size:10px;line-height:1.8;color:var(--muted);margin-top:15px}
+.empty-cart{text-align:center;padding:45px 0;font-size:13px;color:var(--muted)}
+.contact-select{width:100%;padding:12px;border:1px solid var(--border);margin-top:15px;background:var(--cream);border-radius:3px}
+.modal{position:fixed;inset:0;z-index:250;display:none;align-items:center;justify-content:center;padding:20px;background:#0009}
 .modal.show{display:flex}
-.modal-box{
-width:min(760px,100%);
-background:white;
-display:grid;
-grid-template-columns:1fr 1fr;
-border-radius:5px;
-overflow:hidden;
-position:relative;
-}
-.modal-box img{height:100%;min-height:350px}
+.modal-box{width:min(760px,100%);background:white;display:grid;grid-template-columns:1fr 1fr;border-radius:5px;overflow:hidden;position:relative}
+.modal-photo{height:100%;min-height:350px;background:#e5e9df}
+.modal-photo img{height:100%;min-height:350px}
 .modal-copy{padding:35px}
-.modal-copy h2{
-font-size:33px;
-color:var(--green);
-margin-bottom:18px;
-}
-.modal-copy p{
-font-size:13px;
-line-height:1.9;
-color:var(--muted);
-margin-bottom:25px;
-}
-.modal-copy .plant-price{
-font-size:21px;
-margin-bottom:25px;
-}
-
-/* MOBILE */
+.modal-copy h2{font-size:33px;color:var(--green);margin-bottom:18px}
+.modal-copy p{font-size:13px;line-height:1.9;color:var(--muted);margin-bottom:25px}
+.modal-copy .plant-price{font-size:21px;margin-bottom:25px}
 @media(max-width:950px){
 .plant-grid{grid-template-columns:repeat(3,1fr)}
 .collections{grid-template-columns:repeat(2,1fr)}
@@ -662,16 +174,7 @@ margin-bottom:25px;
 .brand-name{font-size:19px}
 .brand-symbol{width:38px;height:38px}
 .menu-btn{display:block}
-.nav-links{
-display:none;
-position:absolute;
-top:72px;left:0;right:0;
-background:var(--cream);
-padding:25px;
-flex-direction:column;
-align-items:stretch;
-border-bottom:1px solid var(--border);
-}
+.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:var(--cream);padding:25px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--border)}
 .nav-links.show{display:flex}
 .nav-links a{padding:8px}
 .cart-btn{align-self:flex-start}
@@ -701,164 +204,78 @@ border-bottom:1px solid var(--border);
 .footer-grid{grid-template-columns:1fr;gap:30px}
 .footer-bottom{flex-direction:column}
 .modal-box{grid-template-columns:1fr}
-.modal-box img{height:240px;min-height:0}
+.modal-photo,.modal-photo img{height:240px;min-height:0}
 .modal-copy{padding:25px}
 }
 </style>
 </head>
 
 <body>
-
-<div class="topbar">
-A beautiful world begins with a single plant · Asandel Garden
-</div>
+<div class="topbar">A beautiful world begins with a single plant · Asandel Garden</div>
 
 <header>
 <div class="container nav">
 <a href="#home" class="brand">
 <div class="brand-symbol">❧</div>
-<div>
-<div class="brand-name">ASANDEL GARDEN</div>
-<div class="brand-sub">BOTANICAL NURSERY • PLANTS • LANDSCAPING</div>
-</div>
+<div><div class="brand-name">ASANDEL GARDEN</div><div class="brand-sub">BOTANICAL NURSERY • PLANTS • LANDSCAPING</div></div>
 </a>
-
 <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-
 <nav class="nav-links" id="navLinks">
-<a href="#home">Home</a>
-<a href="#collections">Collections</a>
-<a href="#shop">Plants</a>
-<a href="#about">Our Garden</a>
-<a href="#care">Plant Care</a>
+<a href="#home">Home</a><a href="#collections">Collections</a><a href="#shop">Plants</a><a href="#about">Our Garden</a><a href="#care">Plant Care</a>
 <button class="cart-btn" onclick="openCart()">Basket <span class="cart-count" id="cartCount">0</span></button>
 </nav>
 </div>
 </header>
 
 <section class="hero" id="home">
-<div class="container">
-<div class="hero-content">
+<div class="container"><div class="hero-content">
 <div class="eyebrow">Botanical beauty for your everyday life</div>
 <h1>Bring nature<br><em>beautifully home.</em></h1>
-<p>
-Discover beautiful tropical plants, elegant flowers and lush greenery.
-From a single indoor plant to a complete garden transformation,
-Asandel Garden brings natural beauty closer to you.
-</p>
-<div class="hero-buttons">
-<a href="#shop" class="btn btn-gold">EXPLORE OUR PLANTS ↗</a>
-<a href="#about" class="btn btn-outline">OUR GARDEN</a>
-</div>
+<p>Discover beautiful tropical plants, elegant flowers and lush greenery. From a single indoor plant to a complete garden transformation, Asandel Garden brings natural beauty closer to you.</p>
+<div class="hero-buttons"><a href="#shop" class="btn btn-gold">EXPLORE OUR PLANTS ↗</a><a href="#about" class="btn btn-outline">OUR GARDEN</a></div>
 <div class="hero-note">GROW BEAUTY · CREATE PEACE · LIVE NATURALLY</div>
-</div>
-</div>
+</div></div>
 </section>
 
 <section class="trust">
-<div class="trust-item">
-<div class="trust-icon">🌿</div>
-<h4>Beautiful Greenery</h4>
-<p>Plants for every space</p>
-</div>
-<div class="trust-item">
-<div class="trust-icon">🌷</div>
-<h4>Colorful Flowers</h4>
-<p>Bring your garden to life</p>
-</div>
-<div class="trust-item">
-<div class="trust-icon">☀️</div>
-<h4>Tropical Beauty</h4>
-<p>Inspired by nature</p>
-</div>
-<div class="trust-item">
-<div class="trust-icon">🏡</div>
-<h4>Garden Inspiration</h4>
-<p>Make your space flourish</p>
-</div>
+<div class="trust-item"><div class="trust-icon">🌿</div><h4>Beautiful Greenery</h4><p>Plants for every space</p></div>
+<div class="trust-item"><div class="trust-icon">🌷</div><h4>Colorful Flowers</h4><p>Bring your garden to life</p></div>
+<div class="trust-item"><div class="trust-icon">☀️</div><h4>Tropical Beauty</h4><p>Inspired by nature</p></div>
+<div class="trust-item"><div class="trust-icon">🏡</div><h4>Garden Inspiration</h4><p>Make your space flourish</p></div>
 </section>
 
 <section class="section" id="collections">
 <div class="container">
-<div class="heading">
-<div class="eyebrow">Explore the collection</div>
-<h2>Nature, in every form.</h2>
-<p>Find greenery that matches your space, your personality and the beauty you want to create.</p>
-</div>
-
+<div class="heading"><div class="eyebrow">Explore the collection</div><h2>Nature, in every form.</h2><p>Find greenery that matches your space, your personality and the beauty you want to create.</p></div>
 <div class="collections">
-<div class="collection" onclick="setCategory('Indoor')">
-<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=85" alt="Indoor plants">
-<div class="collection-title">Indoor Plants<span>GREENERY FOR YOUR HOME ↗</span></div>
-</div>
-
-<div class="collection" onclick="setCategory('Flowering')">
-<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=85" alt="Flowering garden">
-<div class="collection-title">Flowering Plants<span>COLORFUL NATURAL BEAUTY ↗</span></div>
-</div>
-
-<div class="collection" onclick="setCategory('Outdoor')">
-<img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=85" alt="Outdoor garden">
-<div class="collection-title">Outdoor Plants<span>BEAUTIFUL GARDEN SPACES ↗</span></div>
-</div>
-
-<div class="collection" onclick="setCategory('Palm')">
-<img src="https://images.unsplash.com/photo-1512428813834-c702c7702b78?auto=format&fit=crop&w=800&q=85" alt="Tropical palms">
-<div class="collection-title">Palms & Trees<span>TROPICAL ELEGANCE ↗</span></div>
-</div>
-</div>
-</div>
+<div class="collection" onclick="setCategory('Indoor')"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=85" alt="Indoor plants"><div class="collection-title">Indoor Plants<span>GREENERY FOR YOUR HOME ↗</span></div></div>
+<div class="collection" onclick="setCategory('Flowering')"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=85" alt="Flowering garden"><div class="collection-title">Flowering Plants<span>COLORFUL NATURAL BEAUTY ↗</span></div></div>
+<div class="collection" onclick="setCategory('Outdoor')"><img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=85" alt="Outdoor garden"><div class="collection-title">Outdoor Plants<span>BEAUTIFUL GARDEN SPACES ↗</span></div></div>
+<div class="collection" onclick="setCategory('Palm')"><img src="https://images.unsplash.com/photo-1512428813834-c702c7702b78?auto=format&fit=crop&w=800&q=85" alt="Tropical palms"><div class="collection-title">Palms & Trees<span>TROPICAL ELEGANCE ↗</span></div></div>
+</div></div>
 </section>
 
 <section class="section shop-section" id="shop">
 <div class="container">
-<div class="heading">
-<div class="eyebrow">The Asandel collection</div>
-<h2>Plants to fall in love with.</h2>
-<p>Explore our botanical collection. Add your favorites to your basket and send your enquiry directly to us on WhatsApp.</p>
-</div>
-
+<div class="heading"><div class="eyebrow">The Asandel collection</div><h2>Plants to fall in love with.</h2><p>Explore our botanical collection. Add your favorites to your basket and send your enquiry directly to us on WhatsApp.</p></div>
 <div class="shop-toolbar">
 <input class="search" id="search" type="search" placeholder="Search plants by name..." aria-label="Search plants">
-
 <div class="filters">
-<button class="filter active" data-cat="All">All Plants</button>
-<button class="filter" data-cat="Indoor">Indoor</button>
-<button class="filter" data-cat="Flowering">Flowering</button>
-<button class="filter" data-cat="Outdoor">Outdoor</button>
-<button class="filter" data-cat="Palm">Palms</button>
+<button class="filter active" data-cat="All">All Plants</button><button class="filter" data-cat="Indoor">Indoor</button><button class="filter" data-cat="Flowering">Flowering</button><button class="filter" data-cat="Outdoor">Outdoor</button><button class="filter" data-cat="Palm">Palms</button>
 </div>
 </div>
-
 <div class="plant-grid" id="plantGrid"></div>
 </div>
 </section>
 
 <section class="section" id="about">
 <div class="container about-grid">
-<div class="about-image">
-<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1100&q=85" alt="Beautiful natural garden">
-</div>
-
+<div class="about-image"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1100&q=85" alt="Beautiful natural garden"></div>
 <div class="about-copy">
-<div class="eyebrow">Welcome to Asandel Garden</div>
-<h2>Where nature meets elegance.</h2>
-<p>
-We believe plants do more than decorate a space. They bring freshness,
-beauty, peace and a natural sense of harmony into our everyday surroundings.
-</p>
-<p>
-Whether you are refreshing your home, creating a welcoming office,
-or transforming your outdoor space, we want to help you discover
-greenery that makes your world feel special.
-</p>
-
-<div class="about-list">
-<div><span>✦</span> Beautiful indoor and outdoor plants</div>
-<div><span>✦</span> Flowering plants and tropical greenery</div>
-<div><span>✦</span> Garden inspiration and natural beauty</div>
-</div>
-
+<div class="eyebrow">Welcome to Asandel Garden</div><h2>Where nature meets elegance.</h2>
+<p>We believe plants do more than decorate a space. They bring freshness, beauty, peace and a natural sense of harmony into our everyday surroundings.</p>
+<p>Whether you are refreshing your home, creating a welcoming office, or transforming your outdoor space, we want to help you discover greenery that makes your world feel special.</p>
+<div class="about-list"><div><span>✦</span> Beautiful indoor and outdoor plants</div><div><span>✦</span> Flowering plants and tropical greenery</div><div><span>✦</span> Garden inspiration and natural beauty</div></div>
 <a href="#shop" class="btn btn-green">DISCOVER OUR COLLECTION ↗</a>
 </div>
 </div>
@@ -866,441 +283,150 @@ greenery that makes your world feel special.
 
 <section class="section care-section" id="care">
 <div class="container">
-<div class="heading">
-<div class="eyebrow">Grow with confidence</div>
-<h2>Every plant deserves a little love.</h2>
-<p>Simple habits help your plants stay healthy, vibrant and beautiful.</p>
-</div>
-
+<div class="heading"><div class="eyebrow">Grow with confidence</div><h2>Every plant deserves a little love.</h2><p>Simple habits help your plants stay healthy, vibrant and beautiful.</p></div>
 <div class="care-grid">
-<div class="care-card">
-<div class="care-icon">☀️</div>
-<h3>Find the light</h3>
-<p>Choose a spot that suits your plant. Some varieties prefer bright indirect light, while flowering and outdoor plants may need more sunshine.</p>
-</div>
-<div class="care-card">
-<div class="care-icon">💧</div>
-<h3>Water wisely</h3>
-<p>Check the soil before watering. Avoid keeping roots constantly soaked, and adjust watering to the plant, pot and weather conditions.</p>
-</div>
-<div class="care-card">
-<div class="care-icon">🌱</div>
-<h3>Let it grow</h3>
-<p>Use suitable soil, remove damaged leaves and give your plants room to grow. Observe them regularly and respond to their needs.</p>
-</div>
-</div>
-</div>
+<div class="care-card"><div class="care-icon">☀️</div><h3>Find the light</h3><p>Choose a spot that suits your plant. Some varieties prefer bright indirect light, while flowering and outdoor plants may need more sunshine.</p></div>
+<div class="care-card"><div class="care-icon">💧</div><h3>Water wisely</h3><p>Check the soil before watering. Avoid keeping roots constantly soaked, and adjust watering to the plant, pot and weather conditions.</p></div>
+<div class="care-card"><div class="care-icon">🌱</div><h3>Let it grow</h3><p>Use suitable soil, remove damaged leaves and give your plants room to grow. Observe them regularly and respond to their needs.</p></div>
+</div></div>
 </section>
 
 <section class="contact" id="contact">
 <div class="container contact-inner">
-<div>
-<div class="eyebrow">Let's grow something beautiful</div>
-<h2>Ready to bring nature home?</h2>
-<p>Ask us about available plants, prices and garden options.<br>We would love to hear from you.</p>
-</div>
-
-<div class="contact-actions">
-<a href="https://wa.me/233553887852" target="_blank" rel="noopener" class="btn btn-green">WHATSAPP US ↗</a>
-<a href="tel:0553887852" class="btn btn-light">CALL THE NURSERY</a>
-</div>
+<div><div class="eyebrow">Let's grow something beautiful</div><h2>Ready to bring nature home?</h2><p>Ask us about available plants, prices and garden options.<br>We would love to hear from you.</p></div>
+<div class="contact-actions"><a href="https://wa.me/233553887852" target="_blank" rel="noopener" class="btn btn-green">WHATSAPP 055 388 7852 ↗</a><a href="https://wa.me/233264164445" target="_blank" rel="noopener" class="btn btn-light">WHATSAPP 026 416 4445 ↗</a></div>
 </div>
 </section>
 
-<footer>
-<div class="container">
+<footer><div class="container">
 <div class="footer-grid">
-<div class="footer-about">
-<div class="brand">
-<div class="brand-symbol">❧</div>
-<div>
-<div class="brand-name" style="color:white">ASANDEL GARDEN</div>
-<div class="brand-sub" style="color:#a8b8aa">BOTANICAL NURSERY • PLANTS • LANDSCAPING</div>
+<div class="footer-about"><div class="brand"><div class="brand-symbol">❧</div><div><div class="brand-name" style="color:white">ASANDEL GARDEN</div><div class="brand-sub" style="color:#a8b8aa">BOTANICAL NURSERY • PLANTS • LANDSCAPING</div></div><p>Beautiful plants. Natural elegance. A little more green in every corner of your world. Bring nature home with Asandel Garden.</p></div>
+<div><h4>EXPLORE</h4><ul><li><a href="#home">Home</a></li><li><a href="#collections">Collections</a></li><li><a href="#shop">Plant Catalogue</a></li><li><a href="#about">Our Garden</a></li><li><a href="#care">Plant Care</a></li></ul></div>
+<div><h4>CONTACT US</h4><ul><li><a href="tel:0553887852">055 388 7852</a></li><li><a href="tel:0264164445">026 416 4445</a></li><li><a href="https://wa.me/233553887852">WhatsApp 1</a></li><li><a href="https://wa.me/2332641644445">WhatsApp 2</a></li></ul></div>
 </div>
-<p>Beautiful plants. Natural elegance. A little more green in every corner of your world. Bring nature home with Asandel Garden.</p>
-</div>
+<div class="footer-bottom"><div>© <span id="year"></span> Asandel Garden. All rights reserved.</div><div>Bring Nature Home 🌿</div></div>
+</div></footer>
 
-<div>
-<h4>EXPLORE</h4>
-<ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#collections">Collections</a></li>
-<li><a href="#shop">Plant Catalogue</a></li>
-<li><a href="#about">Our Garden</a></li>
-<li><a href="#care">Plant Care</a></li>
-</ul>
-</div>
-
-<div>
-<h4>CONTACT US</h4>
-<ul>
-<li><a href="tel:0553887852">055 388 7852</a></li>
-<li><a href="tel:0264164445">026 416 4445</a></li>
-<li><a href="https://wa.me/233553887852">WhatsApp</a></li>
-<li><a href="https://wa.me/233264164445">WhatsApp Alternative</a></li>
-</ul>
-</div>
-</div>
-
-<div class="footer-bottom">
-<div>© <span id="year"></span> Asandel Garden. All rights reserved.</div>
-<div>Bring Nature Home 🌿</div>
-</div>
-</div>
-</footer>
-
-<!-- BASKET DRAWER -->
 <div class="overlay" id="overlay" onclick="closeCart()"></div>
-
 <div class="drawer" id="drawer">
-<div class="drawer-head">
-<h2>Your Basket</h2>
-<button class="close" onclick="closeCart()">×</button>
-</div>
-
+<div class="drawer-head"><h2>Your Basket</h2><button class="close" onclick="closeCart()">×</button></div>
 <div class="cart-items" id="cartItems"></div>
-
-<div class="cart-total">
-<span>Estimated Total</span>
-<span id="total">GH₵0.00</span>
-</div>
-
+<div class="cart-total"><span>Estimated Total</span><span id="total">GH₵0.00</span></div>
+<label for="whatsappNumber" style="display:block;font-size:12px;margin-top:18px">Choose WhatsApp contact</label>
+<select id="whatsappNumber" class="contact-select"><option value="233553887852">055 388 7852</option><option value="233264164445">026 416 4445</option></select>
 <button class="btn btn-green checkout" onclick="checkout()">ORDER VIA WHATSAPP ↗</button>
 <p class="cart-note">Prices and availability are subject to confirmation. Your basket will be sent to WhatsApp for order confirmation.</p>
 </div>
 
-<!-- PLANT DETAILS -->
 <div class="modal" id="modal" onclick="closeModal(event)">
 <div class="modal-box">
 <button class="close" style="position:absolute;right:15px;top:12px;z-index:2" onclick="hideModal()">×</button>
-<img id="detailImage" alt="">
-<div class="modal-copy">
-<div class="eyebrow" id="detailCat"></div>
-<h2 id="detailName"></h2>
-<p id="detailDesc"></p>
-<div class="plant-price" id="detailPrice"></div>
-<button class="btn btn-green" id="detailAdd">ADD TO BASKET</button>
-</div>
-</div>
-</div>
+<div class="modal-photo" id="detailPhoto"></div>
+<div class="modal-copy"><div class="eyebrow" id="detailCat"></div><h2 id="detailName"></h2><p id="detailDesc"></p><div class="plant-price" id="detailPrice"></div><button class="btn btn-green" id="detailAdd">ADD TO BASKET</button></div>
+</div></div>
 
 <script>
-/*
-  IMPORTANT:
-  Each plant has a species-specific Wikipedia page title.
-  The site retrieves that article's thumbnail through Wikipedia's API.
-
-  This helps prevent unrelated plant images being shown.
-  If the article has no thumbnail or the network fails,
-  a branded placeholder is shown instead of a random wrong photo.
-
-  Catalogue prices below are demo prices. Confirm them with the nursery.
-*/
+/* Sample catalogue prices: confirm actual prices with the nursery.
+Wikipedia API thumbnails are species-page based; if unavailable,
+the site displays a named placeholder rather than a random photo. */
 
 const plants = [
-{
-id:1,
-name:"ZZ Plant",
-wiki:"Zamioculcas zamiifolia",
-category:"Indoor",
-price:250,
-description:"Glossy, upright tropical foliage with a graceful appearance. A popular low-maintenance houseplant."
-},
-{
-id:2,
-name:"Aloe Vera",
-wiki:"Aloe vera",
-category:"Indoor",
-price:100,
-description:"A fleshy-leaved succulent that enjoys bright light and well-drained soil."
-},
-{
-id:3,
-name:"Rubber Plant",
-wiki:"Ficus elastica",
-category:"Indoor",
-price:450,
-description:"A bold tropical foliage plant with large, shiny leaves and an elegant upright shape."
-},
-{
-id:4,
-name:"Peace Lily",
-wiki:"Spathiphyllum",
-category:"Indoor",
-price:350,
-description:"A graceful tropical plant with rich green leaves and beautiful white flower-like spathes."
-},
-{
-id:5,
-name:"Hibiscus",
-wiki:"Hibiscus rosa-sinensis",
-category:"Flowering",
-price:350,
-description:"A tropical flowering shrub admired for its large, colorful blooms."
-},
-{
-id:6,
-name:"Areca Palm",
-wiki:"Dypsis lutescens",
-category:"Palm",
-price:500,
-description:"A graceful tropical palm with arching, feathery fronds."
-},
-{
-id:7,
-name:"Spider Plant",
-wiki:"Chlorophytum comosum",
-category:"Indoor",
-price:250,
-description:"A leafy plant with arching foliage and little plantlets that look lovely in hanging pots."
-},
-{
-id:8,
-name:"Monstera",
-wiki:"Monstera deliciosa",
-category:"Indoor",
-price:400,
-description:"A tropical plant famous for its large leaves with natural splits and openings."
-},
-{
-id:9,
-name:"Bougainvillea",
-wiki:"Bougainvillea",
-category:"Flowering",
-price:400,
-description:"A sun-loving tropical ornamental climber with vivid colorful bracts."
-},
-{
-id:10,
-name:"Morning Glory",
-wiki:"Ipomoea purpurea",
-category:"Flowering",
-price:250,
-description:"A climbing plant with trumpet-shaped blooms, suitable for trellises and garden borders."
-},
-{
-id:11,
-name:"Boston Fern",
-wiki:"Nephrolepis exaltata",
-category:"Indoor",
-price:150,
-description:"A lush fern with soft, arching fronds that brings a tropical feel to shaded spaces."
-},
-{
-id:12,
-name:"Snake Plant",
-wiki:"Dracaena trifasciata",
-category:"Indoor",
-price:150,
-description:"A sculptural plant with upright sword-shaped leaves. A popular modern indoor plant."
-},
-{
-id:13,
-name:"Golden Pothos",
-wiki:"Epipremnum aureum",
-category:"Indoor",
-price:800,
-description:"A trailing tropical vine with heart-shaped leaves, ideal for shelves and hanging planters."
-},
-{
-id:14,
-name:"Croton",
-wiki:"Codiaeum variegatum",
-category:"Outdoor",
-price:450,
-description:"A colorful tropical shrub with decorative leaves in shades of green, yellow, orange and red."
-},
-{
-id:15,
-name:"Ixora",
-wiki:"Ixora coccinea",
-category:"Flowering",
-price:350,
-description:"A tropical flowering shrub with clusters of colorful blooms, often used in garden borders."
-},
-{
-id:16,
-name:"Lady Palm",
-wiki:"Rhapis excelsa",
-category:"Palm",
-price:450,
-description:"An elegant clumping palm with fan-shaped leaves, suitable for shaded tropical settings."
-},
-{
-id:17,
-name:"Jasmine",
-wiki:"Jasminum",
-category:"Flowering",
-price:600,
-description:"A flowering plant known for delicate blossoms and a sweet fragrance in many varieties."
-},
-{
-id:18,
-name:"Orchid",
-wiki:"Orchidaceae",
-category:"Flowering",
-price:450,
-description:"An elegant flowering plant with distinctive blooms. Different orchid types have different care needs."
-},
-{
-id:19,
-name:"Fiddle-leaf Fig",
-wiki:"Ficus lyrata",
-category:"Indoor",
-price:350,
-description:"A decorative indoor tree with large violin-shaped leaves and a dramatic upright silhouette."
-},
-{
-id:20,
-name:"Golden Trumpet",
-wiki:"Allamanda cathartica",
-category:"Flowering",
-price:350,
-description:"A tropical flowering shrub or climber with bright yellow trumpet-shaped blossoms."
-},
-{
-id:21,
-name:"Canna Lily",
-wiki:"Canna indica",
-category:"Outdoor",
-price:600,
-description:"A bold tropical garden plant with large leaves and colorful flowers."
-},
-{
-id:22,
-name:"Coleus",
-wiki:"Coleus scutellarioides",
-category:"Outdoor",
-price:250,
-description:"A colorful foliage plant with decorative patterns that brighten garden beds and containers."
-},
-{
-id:23,
-name:"Ponytail Palm",
-wiki:"Beaucarnea recurvata",
-category:"Palm",
-price:450,
-description:"A distinctive ornamental plant with a swollen trunk base and long cascading leaves."
-},
-{
-id:24,
-name:"Garden Rose",
-wiki:"Rosa",
-category:"Flowering",
-price:500,
-description:"A timeless flowering garden favorite available in many colors, forms and fragrant varieties."
-}
+{id:1,name:"ZZ Plant",wiki:"Zamioculcas zamiifolia",category:"Indoor",price:250,description:"Glossy, upright tropical foliage with a graceful appearance. A popular low-maintenance houseplant."},
+{id:2,name:"Aloe Vera",wiki:"Aloe vera",category:"Indoor",price:100,description:"A fleshy-leaved succulent that enjoys bright light and well-drained soil."},
+{id:3,name:"Rubber Plant",wiki:"Ficus elastica",category:"Indoor",price:450,description:"A bold tropical foliage plant with large, shiny leaves and an elegant upright shape."},
+{id:4,name:"Peace Lily",wiki:"Spathiphyllum",category:"Indoor",price:350,description:"A graceful tropical plant with rich green leaves and beautiful white flower-like spathes."},
+{id:5,name:"Hibiscus",wiki:"Hibiscus rosa-sinensis",category:"Flowering",price:350,description:"A tropical flowering shrub admired for its large, colorful blooms."},
+{id:6,name:"Areca Palm",wiki:"Dypsis lutescens",category:"Palm",price:500,description:"A graceful tropical palm with arching, feathery fronds."},
+{id:7,name:"Spider Plant",wiki:"Chlorophytum comosum",category:"Indoor",price:250,description:"A leafy plant with arching foliage and little plantlets that look lovely in hanging pots."},
+{id:8,name:"Monstera",wiki:"Monstera deliciosa",category:"Indoor",price:400,description:"A tropical plant famous for its large leaves with natural splits and openings."},
+{id:9,name:"Bougainvillea",wiki:"Bougainvillea",category:"Flowering",price:400,description:"A sun-loving tropical ornamental climber with vivid colorful bracts."},
+{id:10,name:"Morning Glory",wiki:"Ipomoea purpurea",category:"Flowering",price:250,description:"A climbing plant with trumpet-shaped blooms, suitable for trellises and garden borders."},
+{id:11,name:"Boston Fern",wiki:"Nephrolepis exaltata",category:"Indoor",price:150,description:"A lush fern with soft, arching fronds that brings a tropical feel to shaded spaces."},
+{id:12,name:"Snake Plant",wiki:"Dracaena trifasciata",category:"Indoor",price:150,description:"A sculptural plant with upright sword-shaped leaves. A popular modern indoor plant."},
+{id:13,name:"Golden Pothos",wiki:"Epipremnum aureum",category:"Indoor",price:800,description:"A trailing tropical vine with heart-shaped leaves, ideal for shelves and hanging planters."},
+{id:14,name:"Croton",wiki:"Codiaeum variegatum",category:"Outdoor",price:450,description:"A colorful tropical shrub with decorative leaves in shades of green, yellow, orange and red."},
+{id:15,name:"Ixora",wiki:"Ixora coccinea",category:"Flowering",price:350,description:"A tropical flowering shrub with clusters of colorful blooms, often used in garden borders."},
+{id:16,name:"Lady Palm",wiki:"Rhapis excelsa",category:"Palm",price:450,description:"An elegant clumping palm with fan-shaped leaves, suitable for shaded tropical settings."},
+{id:17,name:"Jasmine",wiki:"Jasminum",category:"Flowering",price:600,description:"A flowering plant known for delicate blossoms and a sweet fragrance in many varieties."},
+{id:18,name:"Orchid",wiki:"Orchidaceae",category:"Flowering",price:450,description:"An elegant flowering plant with distinctive blooms. Different orchid types have different care needs."},
+{id:19,name:"Fiddle-leaf Fig",wiki:"Ficus lyrata",category:"Indoor",price:350,description:"A decorative indoor tree with large violin-shaped leaves and a dramatic upright silhouette."},
+{id:20,name:"Golden Trumpet",wiki:"Allamanda cathartica",category:"Flowering",price:350,description:"A tropical flowering shrub or climber with bright yellow trumpet-shaped blossoms."},
+{id:21,name:"Canna Lily",wiki:"Canna indica",category:"Outdoor",price:600,description:"A bold tropical garden plant with large leaves and colorful flowers."},
+{id:22,name:"Coleus",wiki:"Coleus scutellarioides",category:"Outdoor",price:250,description:"A colorful foliage plant with decorative patterns that brighten garden beds and containers."},
+{id:23,name:"Ponytail Palm",wiki:"Beaucarnea recurvata",category:"Palm",price:450,description:"A distinctive ornamental plant with a swollen trunk base and long cascading leaves."},
+{id:24,name:"Garden Rose",wiki:"Rosa",category:"Flowering",price:500,description:"A timeless flowering garden favorite available in many colors, forms and fragrant varieties."},
+{id:25,name:"Bamboo Plant",wiki:"Bambusoideae",category:"Outdoor",price:350,description:"A beautiful tropical plant with elegant stems and lush green foliage, suitable for garden decoration and landscaping."},
+{id:26,name:"Cordyline Plant",wiki:"Cordyline fruticosa",category:"Outdoor",price:300,description:"A striking tropical ornamental plant with colorful sword-shaped leaves that brighten gardens and landscapes."},
+{id:27,name:"Geranium Aralia",wiki:"Polyscias fruticosa",category:"Outdoor",price:350,description:"A graceful tropical shrub with finely divided green leaves and an attractive compact shape."},
+{id:28,name:"Poison Bulb Plant",wiki:"Crinum asiaticum",category:"Outdoor",price:350,description:"A dramatic ornamental plant with long green leaves and fragrant white flowers. Some parts may be poisonous if eaten; keep away from children and pets."},
+{id:29,name:"Twisted Fern",wiki:"Nephrolepis exaltata",category:"Indoor",price:250,description:"A decorative fern with curly or twisting fronds that adds a lovely tropical appearance to shaded spaces. Confirm the exact variety."},
+{id:30,name:"Lucky Plant",wiki:"Dracaena sanderiana",category:"Indoor",price:200,description:"A popular ornamental plant with slender green stems, often grown in water or decorative containers indoors. Confirm the exact local variety."},
+{id:31,name:"Shrubs",wiki:"Shrub",category:"Outdoor",price:300,description:"Garden shrubs suitable for landscaping, garden borders and adding greenery to outdoor spaces. Ask us about available varieties."},
+{id:32,name:"Foxtail Fern",wiki:"Asparagus densiflorus Myers",category:"Outdoor",price:250,description:"A decorative plant with fluffy, upright green foliage resembling a fox's tail, perfect for garden borders and pots."},
+{id:33,name:"Travellers Palm",wiki:"Ravenala madagascariensis",category:"Palm",price:700,description:"A magnificent tropical landscaping plant with large fan-shaped leaves that creates an impressive garden appearance."},
+{id:34,name:"Jade Plant",wiki:"Crassula ovata",category:"Indoor",price:250,description:"A lovely succulent with thick, glossy green leaves and sturdy stems. It enjoys bright light and well-drained soil."}
 ];
 
 let activeCategory="All";
 let cart=[];
-let imageCache={};
+const imageCache={};
 
-function money(amount){
-return "GH₵"+Number(amount).toFixed(2);
-}
+function money(amount){return "GH₵"+Number(amount).toFixed(2)}
 
-/* SAFE PLACEHOLDER */
 function placeholderHTML(name){
-return `
-<div class="photo-placeholder">
-<div class="leaf">❧</div>
-<strong>${name}</strong>
-<small>Botanical Collection</small>
-</div>`;
+return `<div class="photo-placeholder"><div class="leaf">❧</div><strong>${name}</strong><small>Botanical Collection</small></div>`;
 }
 
-/* SPECIES-SPECIFIC IMAGE FETCH */
 async function getPlantImage(plant){
-if(imageCache[plant.id])return imageCache[plant.id];
-
+if(Object.prototype.hasOwnProperty.call(imageCache,plant.id))return imageCache[plant.id];
 try{
-const api="https://en.wikipedia.org/api/rest_v1/page/summary/"+
-encodeURIComponent(plant.wiki);
-
+const api="https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(plant.wiki);
 const response=await fetch(api);
-
-if(!response.ok)throw new Error("Wikipedia image unavailable");
-
+if(!response.ok)throw new Error("Image unavailable");
 const data=await response.json();
-
-if(data.thumbnail && data.thumbnail.source){
-imageCache[plant.id]=data.thumbnail.source;
-return data.thumbnail.source;
-}
+imageCache[plant.id]=data.thumbnail?.source||null;
+return imageCache[plant.id];
 }catch(error){
 console.warn("Species photo unavailable for "+plant.name);
-}
-
 imageCache[plant.id]=null;
 return null;
 }
+}
 
-/* INSERT IMAGE OR ACCURATE LABEL PLACEHOLDER */
 function loadPlantImage(container,plant){
 container.innerHTML=placeholderHTML(plant.name);
-
 getPlantImage(plant).then(src=>{
-if(src){
-container.innerHTML="";
+if(!src)return;
 const img=document.createElement("img");
-img.src=src;
-img.alt=plant.name;
-img.loading="lazy";
-img.onerror=()=>{
-container.innerHTML=placeholderHTML(plant.name);
-};
+img.src=src;img.alt=plant.name;img.loading="lazy";
+img.onerror=()=>{container.innerHTML=placeholderHTML(plant.name)};
+container.innerHTML="";
 container.appendChild(img);
-}
 });
 }
 
-/* PLANT CATALOGUE */
 function renderPlants(){
 const grid=document.getElementById("plantGrid");
-const query=document.getElementById("search").value.toLowerCase();
-
+const query=document.getElementById("search").value.toLowerCase().trim();
 const filtered=plants.filter(plant=>{
 const matchesCategory=activeCategory==="All"||plant.category===activeCategory;
-const matchesSearch=
-plant.name.toLowerCase().includes(query)||
-plant.description.toLowerCase().includes(query);
-
+const matchesSearch=plant.name.toLowerCase().includes(query)||plant.description.toLowerCase().includes(query);
 return matchesCategory&&matchesSearch;
 });
-
 grid.innerHTML="";
-
-if(filtered.length===0){
-grid.innerHTML='<div class="no-results">No plants found. Try a different search.</div>';
-return;
-}
-
+if(!filtered.length){grid.innerHTML='<div class="no-results">No plants found. Try a different search.</div>';return}
 filtered.forEach(plant=>{
 const card=document.createElement("article");
 card.className="plant-card";
-
-card.innerHTML=`
-<div class="plant-photo"></div>
-<div class="plant-info">
-<span class="plant-tag">${plant.category}</span>
-<h3>${plant.name}</h3>
-<p>${plant.description}</p>
-<div class="plant-bottom">
-<span class="plant-price">${money(plant.price)}</span>
-<button class="add-btn" onclick="addToCart(${plant.id})">+ ADD TO BASKET</button>
-</div>
-</div>`;
-
+card.innerHTML=`<div class="plant-photo"></div><div class="plant-info"><span class="plant-tag">${plant.category}</span><h3>${plant.name}</h3><p>${plant.description}</p><div class="plant-bottom"><span class="plant-price">${money(plant.price)}</span><button class="add-btn">+ ADD TO BASKET</button></div></div>`;
 loadPlantImage(card.querySelector(".plant-photo"),plant);
 card.querySelector(".plant-photo").onclick=()=>showPlant(plant.id);
 card.querySelector("h3").onclick=()=>showPlant(plant.id);
-
+card.querySelector(".add-btn").onclick=()=>addToCart(plant.id);
 grid.appendChild(card);
 });
 }
 
-/* FILTER BUTTONS */
 document.querySelectorAll(".filter").forEach(button=>{
 button.addEventListener("click",()=>{
 document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
@@ -1309,31 +435,20 @@ activeCategory=button.dataset.cat;
 renderPlants();
 });
 });
-
 document.getElementById("search").addEventListener("input",renderPlants);
 
 function setCategory(category){
 activeCategory=category;
-
-document.querySelectorAll(".filter").forEach(button=>{
-button.classList.toggle("active",button.dataset.cat===category);
-});
-
+document.querySelectorAll(".filter").forEach(button=>button.classList.toggle("active",button.dataset.cat===category));
 renderPlants();
 document.getElementById("shop").scrollIntoView({behavior:"smooth"});
 }
 
-/* SHOPPING BASKET */
 function addToCart(id){
 const plant=plants.find(p=>p.id===id);
 const found=cart.find(p=>p.id===id);
-
-if(found){
-found.qty++;
-}else{
-cart.push({...plant,qty:1});
-}
-
+if(found)found.qty++;
+else cart.push({...plant,qty:1});
 updateCart();
 openCart();
 }
@@ -1342,38 +457,18 @@ function updateCart(){
 const container=document.getElementById("cartItems");
 const count=cart.reduce((sum,item)=>sum+item.qty,0);
 const total=cart.reduce((sum,item)=>sum+item.price*item.qty,0);
-
 document.getElementById("cartCount").textContent=count;
 document.getElementById("total").textContent=money(total);
 container.innerHTML="";
-
-if(!cart.length){
-container.innerHTML='<div class="empty-cart">Your basket is empty.<br><br>Discover a plant you love 🌿</div>';
-return;
-}
-
+if(!cart.length){container.innerHTML='<div class="empty-cart">Your basket is empty.<br><br>Discover a plant you love 🌿</div>';return}
 cart.forEach(item=>{
 const row=document.createElement("div");
 row.className="cart-row";
-
-row.innerHTML=`
-<div class="cart-image"></div>
-<div>
-<h4>${item.name}</h4>
-<p>${money(item.price)} each</p>
-<div class="qty">
-<button onclick="changeQty(${item.id},-1)">−</button>
-<span>${item.qty}</span>
-<button onclick="changeQty(${item.id},1)">+</button>
-</div>
-</div>
-<button class="remove" onclick="removeItem(${item.id})">Remove</button>`;
-
+row.innerHTML=`<div class="cart-image" style="height:65px;width:65px;overflow:hidden"></div><div><h4>${item.name}</h4><p>${money(item.price)} each</p><div class="qty"><button class="minus">−</button><span>${item.qty}</span><button class="plus">+</button></div></div><button class="remove">Remove</button>`;
 loadPlantImage(row.querySelector(".cart-image"),item);
-row.querySelector(".cart-image").style.height="65px";
-row.querySelector(".cart-image").style.width="65px";
-row.querySelector(".cart-image").style.overflow="hidden";
-
+row.querySelector(".minus").onclick=()=>changeQty(item.id,-1);
+row.querySelector(".plus").onclick=()=>changeQty(item.id,1);
+row.querySelector(".remove").onclick=()=>removeItem(item.id);
 container.appendChild(row);
 });
 }
@@ -1381,117 +476,45 @@ container.appendChild(row);
 function changeQty(id,change){
 const item=cart.find(p=>p.id===id);
 if(!item)return;
-
 item.qty+=change;
-
-if(item.qty<=0){
-cart=cart.filter(p=>p.id!==id);
-}
-
+if(item.qty<=0)cart=cart.filter(p=>p.id!==id);
 updateCart();
 }
+function removeItem(id){cart=cart.filter(p=>p.id!==id);updateCart()}
+function openCart(){document.getElementById("drawer").classList.add("open");document.getElementById("overlay").classList.add("show")}
+function closeCart(){document.getElementById("drawer").classList.remove("open");document.getElementById("overlay").classList.remove("show")}
 
-function removeItem(id){
-cart=cart.filter(p=>p.id!==id);
-updateCart();
-}
-
-function openCart(){
-document.getElementById("drawer").classList.add("open");
-document.getElementById("overlay").classList.add("show");
-}
-
-function closeCart(){
-document.getElementById("drawer").classList.remove("open");
-document.getElementById("overlay").classList.remove("show");
-}
-
-/* WHATSAPP ORDER */
 function checkout(){
-if(!cart.length){
-alert("Your basket is empty. Add some plants first.");
-return;
-}
-
+if(!cart.length){alert("Your basket is empty. Add some plants first.");return}
 const total=cart.reduce((sum,item)=>sum+item.price*item.qty,0);
-
 let message="Hello Asandel Garden 🌿\n\nI would like to enquire about these plants:\n\n";
-
-cart.forEach(item=>{
-message+="• "+item.name+" x"+item.qty+
-" — "+money(item.price*item.qty)+"\n";
-});
-
-message+="\nEstimated total: "+money(total);
-message+="\n\nPlease confirm availability and prices. Thank you!";
-
-const phone="233553887852";
+cart.forEach(item=>message+="• "+item.name+" x"+item.qty+" — "+money(item.price*item.qty)+"\n");
+message+="\nEstimated total: "+money(total)+"\n\nPlease confirm availability and prices. Thank you!";
+const phone=document.getElementById("whatsappNumber").value;
 window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
 }
 
-/* PLANT DETAILS */
 function showPlant(id){
 const plant=plants.find(p=>p.id===id);
 if(!plant)return;
-
 document.getElementById("detailName").textContent=plant.name;
 document.getElementById("detailCat").textContent=plant.category;
 document.getElementById("detailDesc").textContent=plant.description;
 document.getElementById("detailPrice").textContent=money(plant.price);
-
-const imageContainer=document.getElementById("detailImage");
-imageContainer.style.display="none";
-
-const parent=imageContainer.parentElement;
-let detailPhoto=parent.querySelector(".detail-photo");
-
-if(!detailPhoto){
-detailPhoto=document.createElement("div");
-detailPhoto.className="detail-photo";
-detailPhoto.style.minHeight="350px";
-detailPhoto.style.background="#e5e9df";
-parent.insertBefore(detailPhoto,imageContainer);
-}
-
-loadPlantImage(detailPhoto,plant);
-imageContainer.remove();
-
-document.getElementById("detailAdd").onclick=()=>{
-hideModal();
-addToCart(plant.id);
-};
-
+const photo=document.getElementById("detailPhoto");
+loadPlantImage(photo,plant);
+document.getElementById("detailAdd").onclick=()=>{hideModal();addToCart(plant.id)};
 document.getElementById("modal").classList.add("show");
 }
+function hideModal(){document.getElementById("modal").classList.remove("show")}
+function closeModal(event){if(event.target.id==="modal")hideModal()}
 
-function hideModal(){
-document.getElementById("modal").classList.remove("show");
-}
-
-function closeModal(event){
-if(event.target.id==="modal"){
-hideModal();
-}
-}
-
-/* MOBILE NAV */
-document.getElementById("menuBtn").addEventListener("click",()=>{
-document.getElementById("navLinks").classList.toggle("show");
-});
-
-document.querySelectorAll(".nav-links a").forEach(link=>{
-link.addEventListener("click",()=>{
-document.getElementById("navLinks").classList.remove("show");
-});
-});
-
-/* FOOTER */
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("show"));
+document.querySelectorAll(".nav-links a").forEach(link=>link.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("show")));
 document.getElementById("year").textContent=new Date().getFullYear();
 
-/* START */
 renderPlants();
 updateCart();
 </script>
-
 </body>
 </html>
